@@ -1,0 +1,3 @@
+#vend directory
+.venv/
+.env
